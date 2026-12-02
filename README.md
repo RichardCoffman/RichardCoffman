@@ -1,4 +1,4 @@
-<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22RichardCoffman%22%2C%22name%22%3A%22Richard%20Allen%20Coffman%22%2C%22email%22%3A%22richard.a.coffman%40gmail.com%22%2C%22linkedin%22%3A%22https%3A%2F%2Fwww.linkedin.com%2Fin%2Frichard-allen-coffman%2F%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22%22%2C%22themeIdx%22%3A0%2C%22skills%22%3A%5B%22Subnetting%22%2C%22VLANs%22%2C%22Wi-Fi%22%2C%22Network%2B%22%2C%22VPN%22%2C%22Operating%20Systems%22%2C%22PC%20Assembly%22%2C%22Peripheral%20Devices%22%5D%2C%22headlines%22%3A%5B%22IT%20Professional%22%2C%22Cybersecurity%20Professional%22%2C%22Help%20Desk%20Specialist%22%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%7B%22name%22%3A%22CompTIA%20A%2B%22%2C%22issuer%22%3A%22CompTIA%22%2C%22link%22%3A%22%22%2C%22badge%22%3A%22%22%7D%2C%7B%22name%22%3A%22CompTIA%20%20Network%2B%22%2C%22issuer%22%3A%22CompTIA%22%2C%22link%22%3A%22%22%2C%22badge%22%3A%22%22%7D%2C%7B%22name%22%3A%22CompTIA%20CIOS%22%2C%22issuer%22%3A%22CompTIA%22%2C%22link%22%3A%22%22%2C%22badge%22%3A%22%22%7D%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
+<!--MYCC-PORTFOLIO-META:%7B%22v%22%3A3%2C%22github%22%3A%22RichardCoffman%22%2C%22name%22%3A%22Richard%20Allen%20Coffman%22%2C%22email%22%3A%22richard.a.coffman%40gmail.com%22%2C%22linkedin%22%3A%22https%3A%2F%2Fwww.linkedin.com%2Fin%2Frichard-allen-coffman%2F%22%2C%22resume%22%3A%22%22%2C%22bio%22%3A%22%22%2C%22themeIdx%22%3A0%2C%22skills%22%3A%5B%22Subnetting%22%2C%22VLANs%22%2C%22Wi-Fi%22%2C%22Network%2B%22%2C%22VPN%22%2C%22Operating%20Systems%22%2C%22PC%20Assembly%22%2C%22Peripheral%20Devices%22%5D%2C%22headlines%22%3A%5B%22IT%20Professional%22%2C%22Cybersecurity%20Professional%22%2C%22Help%20Desk%20Specialist%22%5D%2C%22customHeadlines%22%3A%5B%5D%2C%22customSkills%22%3A%5B%5D%2C%22certs%22%3A%5B%7B%22name%22%3A%22CompTIA%20A%2B%22%2C%22issuer%22%3A%22CompTIA%22%2C%22link%22%3A%22https%3A%2F%2Fwww.credly.com%2Fbadges%2F50fcd0b0-b44a-46be-9887-7f6bbb96b4c2%2Fpublic_url%22%2C%22badge%22%3A%22%22%7D%2C%7B%22name%22%3A%22CompTIA%20%20Network%2B%22%2C%22issuer%22%3A%22CompTIA%22%2C%22link%22%3A%22https%3A%2F%2Fwww.credly.com%2Fbadges%2Fbb37ebb9-fd29-486b-8f39-c18be8609205%2Fpublic_url%22%2C%22badge%22%3A%22%22%7D%2C%7B%22name%22%3A%22CompTIA%20CIOS%22%2C%22issuer%22%3A%22CompTIA%22%2C%22link%22%3A%22https%3A%2F%2Fwww.credly.com%2Fbadges%2F8c76b435-06bb-40a4-8049-ed5cd20d348f%2Fpublic_url%22%2C%22badge%22%3A%22%22%7D%5D%2C%22customLabs%22%3A%7B%221%22%3A%5B%5D%2C%222%22%3A%5B%5D%2C%223%22%3A%5B%5D%2C%224%22%3A%5B%5D%2C%225%22%3A%5B%5D%2C%226%22%3A%5B%5D%7D%7D-->
 
 <div align="center">
 
@@ -34,51 +34,53 @@
 
 | Certification | Issuer | Verify | Badge |
 |---|---|---|---|
-| CompTIA A+ | CompTIA | — | — |
-| CompTIA  Network+ | CompTIA | — | — |
-| CompTIA CIOS | CompTIA | — | — |
+| CompTIA A+ | CompTIA | [Verify](https://www.credly.com/badges/50fcd0b0-b44a-46be-9887-7f6bbb96b4c2/public_url) | — |
+| CompTIA  Network+ | CompTIA | [Verify](https://www.credly.com/badges/bb37ebb9-fd29-486b-8f39-c18be8609205/public_url) | — |
+| CompTIA CIOS | CompTIA | [Verify](https://www.credly.com/badges/8c76b435-06bb-40a4-8049-ed5cd20d348f/public_url) | — |
 
 ---
 
 ## Course Portfolio
 
 <details>
-<summary><strong>Course 1: A+ Core I</strong></summary>
+<summary><strong>Course 1: Networking I</strong></summary>
 
 *No labs added yet.*
 
 </details>
 
 <details>
-<summary><strong>Course 2: A+ Core 2</strong></summary>
+<summary><strong>Course 2: Computer & Security Essentials</strong></summary>
 
 *No labs added yet.*
 
 </details>
 
 <details>
-<summary><strong>Course 3: Network+ </strong></summary>
+<summary><strong>Course 3: Operating Systems I</strong></summary>
 
 *No labs added yet.*
 
 </details>
 
 <details>
-<summary><strong>Course 4: Security+ </strong></summary>
+<summary><strong>Course 4: Security I</strong></summary>
 
 *No labs added yet.*
 
 </details>
 
 <details>
-<summary><strong>Course 5: Cysa+ </strong></summary>
+<summary><strong>Course 5: Server I</strong></summary>
 
 *No labs added yet.*
 
 </details>
 
 <details>
+<summary><strong>Course 6: Networking & Security I</strong></summary>
 
+*No labs added yet.*
 
 </details>
 
