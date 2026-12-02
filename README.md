@@ -34,7 +34,7 @@
 
 | Certification | Issuer | Verify | Badge |
 |---|---|---|---|
-| CompTIA A+ | CompTIA | [Verify](https://www.credly.com/badges/50fcd0b0-b44a-46be-9887-7f6bbb96b4c2/public_url) | — |
+| CompTIA A+ | CompTIA | [Verify](https://www.credly.com/badges/50fcd0b0-b44a-46be-9887-7f6bbb96b4c2/public_url) | ![Alt Text](https://images.credly.com/size/160x160/images/f6d62c5d-1e1d-4de6-92ee-8dc8c80b1c7b/blob) |
 | CompTIA  Network+ | CompTIA | [Verify](https://www.credly.com/badges/bb37ebb9-fd29-486b-8f39-c18be8609205/public_url) | — |
 | CompTIA CIOS | CompTIA | [Verify](https://www.credly.com/badges/8c76b435-06bb-40a4-8049-ed5cd20d348f/public_url) | — |
 
